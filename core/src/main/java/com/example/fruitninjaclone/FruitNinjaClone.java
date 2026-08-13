@@ -28,8 +28,8 @@ public class FruitNinjaClone extends ApplicationAdapter implements InputProcesso
 
     enum Difficulty {
         EASY(5, 1.4f, 0.010f, 0.98f, 0.85f, 0.80f, "Kolay"),
-        MEDIUM(4, 1.1f, 0.015f, 0.98f, 0.88f, 0.78f, "Orta"),
-        HARD(3, 0.8f, 0.025f, 0.99f, 0.92f, 0.74f, "Zor");
+        MEDIUM(3, 1.1f, 0.015f, 0.98f, 0.88f, 0.78f, "Orta"),
+        HARD(2, 0.8f, 0.025f, 0.99f, 0.92f, 0.74f, "Zor");
 
         final int startLives;
         final float startGenSpeed;
@@ -289,21 +289,13 @@ public class FruitNinjaClone extends ApplicationAdapter implements InputProcesso
         drawKnifeTrail();
 
         // --- Ekran dışı meyve kontrolü ---
-        boolean holdlives = false;
         Array<Fruit> toRemove = new Array<>();
         for (Fruit fruit : fruitArray) {
             if (fruit.outofScreen()) {
                 toRemove.add(fruit);
-                if (fruit.living && fruit.type == Fruit.Type.regular) {
+                if (fruit.type == Fruit.Type.regular) {
                     lives--;
-                    holdlives = true;
-                    break;
                 }
-            }
-        }
-        if (holdlives) {
-            for (Fruit f : fruitArray) {
-                f.living = false;
             }
         }
         for (Fruit f : toRemove) {
