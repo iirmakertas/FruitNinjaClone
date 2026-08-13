@@ -234,7 +234,9 @@ public class FruitNinjaClone extends ApplicationAdapter implements InputProcesso
 
         // Başlık ve buton yazıları
         batch.begin();
-        drawCentered(titleFont, "Fruit Ninja", H * 0.80f);
+        float cocoSize = Fruit.radius * 2.2f;
+        float cocoY = startY + btnH + 20f; // Kolay butonunun 20 piksel üzerinde
+        batch.draw(coconut, W / 2f - cocoSize / 2f, cocoY, cocoSize, cocoSize);
 
         Difficulty[] diffs = Difficulty.values();
         for (int i = 0; i < 3; i++) {
