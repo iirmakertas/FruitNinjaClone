@@ -1,32 +1,86 @@
 # FruitNinjaClone
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+A 2D mobile game inspired by Fruit Ninja, developed with LibGDX as part of my Android development learning journey.
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+Bu proje, Android geliştirme sürecimde LibGDX kullanarak oyun geliştirmeyi öğrenmek amacıyla geliştirdiğim 2D mobil oyun projesidir.
 
-## Platforms
+🇬🇧 English
+🎮 About the Project
 
-- `core`: Main module with the application logic shared by all platforms.
-- `android`: Android mobile platform. Needs Android SDK.
+Fruit Ninja Clone is a 2D mobile game developed with LibGDX.
 
-## Gradle
+I created this project to improve my Android and game development skills by implementing mechanics such as fruit spawning, falling objects, touch interaction, slicing effects and basic game logic.
 
-This project uses [Gradle](https://gradle.org/) to manage dependencies.
-The Gradle wrapper was included, so you can run Gradle tasks using `gradlew.bat` or `./gradlew` commands.
-Useful Gradle tasks and flags:
+The main goal of the project was not only to create a playable game, but also to understand how different game mechanics work together in a real project.
 
-- `--continue`: when using this flag, errors will not stop the tasks from running.
-- `--daemon`: thanks to this flag, Gradle daemon will be used to run chosen tasks.
-- `--offline`: when using this flag, cached dependency archives will be used.
-- `--refresh-dependencies`: this flag forces validation of all dependencies. Useful for snapshot versions.
-- `android:lint`: performs Android project validation.
-- `build`: builds sources and archives of every project.
-- `cleanEclipse`: removes Eclipse project data.
-- `cleanIdea`: removes IntelliJ project data.
-- `clean`: removes `build` folders, which store compiled classes and built archives.
-- `eclipse`: generates Eclipse project data.
-- `idea`: generates IntelliJ project data.
-- `test`: runs unit tests (if any).
+✨ Features
+🍎 Fruit spawning and falling mechanics
+🔪 Fruit slicing interaction
+💥 Slicing effects
+🎯 Touch-based interaction
+🎮 Basic game loop and game logic
+📱 Android support
+🧩 Asset management
+⚙️ Object movement and collision-related mechanics
+🛠️ Technologies
+Java
+LibGDX
+Android
+Gradle
+Android Studio
+📚 What I Learned
 
-Note that most tasks that are not specific to a single project can be run with `name:` prefix, where the `name` should be replaced with the ID of a specific project.
-For example, `core:clean` removes `build` folder only from the `core` project.
+While developing this project, I gained practical experience with:
+Working with the LibGDX framework
+Handling touch input
+Creating and managing game objects
+Implementing falling object mechanics
+Creating fruit slicing effects
+Working with animations and visual effects
+Managing game states and the game loop
+Organizing assets in a game project
+Building and testing a game for Android
+🚀 Purpose
+
+This project was created primarily as a learning project to strengthen my Android development and game development fundamentals through hands-on practice.
+
+🇹🇷 Türkçe
+🎮 Proje Hakkında
+
+Fruit Ninja Clone, LibGDX kullanılarak geliştirilmiş 2D bir mobil oyun projesidir.
+
+Bu projeyi Android ve oyun geliştirme becerilerimi geliştirmek amacıyla yaptım. Proje içerisinde meyvelerin oluşturulması ve düşmesi, dokunmatik ekran etkileşimi, meyve kesme mekaniği ve kesme efektleri gibi çeşitli oyun mekaniklerini uyguladım.
+
+Projedeki temel amacım yalnızca oynanabilir bir oyun oluşturmak değil, farklı oyun mekaniklerinin gerçek bir proje içerisinde nasıl birlikte çalıştığını öğrenmekti.
+
+✨ Özellikler
+🍎 Meyve oluşturma ve düşme mekanikleri
+🔪 Meyve kesme mekaniği
+💥 Kesme efektleri
+🎯 Dokunmatik ekran etkileşimi
+🎮 Temel oyun döngüsü ve oyun mantığı
+📱 Android desteği
+🧩 Asset yönetimi
+⚙️ Nesne hareketleri ve collision ile ilgili mekanikler
+🛠️ Kullanılan Teknolojiler
+Java
+LibGDX
+Android
+Gradle
+Android Studio
+📚 Bu Projede Neler Öğrendim?
+
+Projeyi geliştirirken özellikle şu konularda pratik yaptım:
+LibGDX framework'ü ile çalışmak
+Dokunmatik ekran girdilerini yönetmek
+Oyun nesneleri oluşturmak ve yönetmek
+Düşen nesne mekanikleri oluşturmak
+Meyve kesme efektleri geliştirmek
+Animasyonlar ve görsel efektlerle çalışmak
+Oyun döngüsü ve oyun durumlarını yönetmek
+Oyun projelerinde asset düzenlemek
+Android için oyun build almak ve test etmek
+
+🚀 Projenin Amacı
+
+Bu proje, Android ve oyun geliştirme temellerimi güçlendirmek ve öğrendiğim konuları gerçek bir proje üzerinde uygulamak amacıyla geliştirilmiştir.
