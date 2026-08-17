@@ -277,7 +277,7 @@ public class FruitNinjaClone extends ApplicationAdapter implements InputProcesso
         }
 
         // Skor
-        font.draw(batch, "Score: " + score, 40, 60);
+        font.draw(batch, "Skor: " + score, 40, 60);
 
         // Bıçağı son dokunma noktasına çiz
         if (isTouching && trailPoints.size > 0) {
